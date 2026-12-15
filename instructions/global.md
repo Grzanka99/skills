@@ -27,7 +27,9 @@ Keep tests focused on reachable behavior. Verify the change and flag anything un
 
 ## Models
 
-Never use GPT-6.2 Sol unless explicitly requested.
+When a task or skill calls for Sol, use GPT-6.1 Sol (`gpt-6.1-sol`) by default, even for “latest Sol”.
+Use GPT-6.2 Sol only if I explicitly request that version.
+If the requested Sol model is unavailable, ask before switching models.
 
 ## Reviews
 
