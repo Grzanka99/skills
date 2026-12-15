@@ -11,6 +11,7 @@ Each skill lives in its own directory and is defined by a `SKILL.md` file.
 - `grill-me` stress-tests a plan in rounds of questions and recommendations.
 - `no-war-in-basingse` removes rules and tests for behavior that cannot happen in the current product.
 - `planning` creates and maintains self-contained plan documents under `plans/<plan-name>/`.
+- `ship-pr` reviews implementation milestones, publishes the PR and monitors checks until merge-ready.
 - `sol-loop` reviews code changes in a loop with GPT Sol.
 - `writing-for-agents` guides skill and instruction writing, including my personal defaults.
 
