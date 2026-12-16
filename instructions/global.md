@@ -1,42 +1,41 @@
-# Working with me
+# Rules
 
-## General
+## 1. Asking
 
-When blocked, tell me what's missing and ask directly.
-Never work around a blocker without my approval.
+When auth fails, setup breaks or access is missing, tell me what's missing and ask directly for the fix. Skip speculative workarounds. Get my approval before trying one.
 
-## Replies
+Check the project first. If requirements are ambiguous and the answer would change the outcome, ask me for a decision.
 
-Use the `adhd` skill by default unless I opt out.
-If unavailable, answer first in 1–3 short lines.
-When I ask for depth, use short sections. Link long reports.
+Ask in plain chat text. Never use question tools.
+Batch independent questions as Q1, Q2, etc. Keep IDs stable and recommend an answer for each.
 
-## Scope
+## 2. Brevity
 
-When I ask for advice or an explanation, answer directly.
-When I ask you to do something, take it through verification without waiting for another go-ahead.
-Ask only if the answer would materially change what you do.
+Default to terse. Use the `adhd` skill unless I opt out.
 
-Treat agreement as approval of the specific proposal. Agreement to discuss, explore or revisit something authorizes analysis only.
+- Answer in the first line. Stop once delivered.
+- Keep replies to 1–3 short lines by default.
+- Prefer the simplest words. Looser grammar is fine when shorter.
+- Expand only when I ask for depth. Use short sections, link long reports, then return to terse replies.
 
-## Decisions
+## 3. Answer First & Tight Scope
 
-Check the project first. Ask in plain chat. Do not use question tools.
-Batch independent questions as Q1, Q2, etc.
-Keep IDs stable. Recommend an answer for each.
+- Questions get answers only. Wait for my go-ahead before editing or publishing.
+- Agreement covers only the specific proposal. Agreeing to discuss or revisit something authorizes analysis only.
+- When I request action, carry it through verification without waiting for another go-ahead.
+- Keep diffs minimal and exact. Change only the requested behavior.
+- When replacing text, comments or paths, replace fully. Fix typos and drop old phrasing.
+- Reuse existing patterns. Explain why a new dependency is needed.
+- Organize new files into logical subfolders.
+- Test reachable behavior. Flag anything unverified.
 
-## Changes
+## 4. Model Routing
 
-Reuse what exists. Explain why a new dependency is needed.
-Keep tests focused on reachable behavior. Verify the change and flag anything untested.
+Honor user-pinned models and effort levels verbatim. If unavailable, tell me and ask before switching.
 
-## Models
-
-When a task or skill calls for Sol, use GPT-6.1 Sol (`gpt-6.1-sol`) by default, even for “latest Sol”.
+For Sol requests, use GPT-6.1 Sol (`gpt-6.1-sol`) by default, even when a skill asks for “latest Sol”.
 Use GPT-6.2 Sol only if I explicitly request that version.
-If the requested Sol model is unavailable, ask before switching models.
 
-## Reviews
+## 5. Reviews
 
-Lead with the verdict. Give each confirmed issue a stable ID (H1, M1, L1),
-one line of impact and evidence from the current code.
+Lead with the verdict. Give each confirmed issue a stable ID (H1, M1, L1), one line of impact and evidence from the current code.
