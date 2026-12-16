@@ -1,5 +1,10 @@
 # Working with me
 
+## General
+
+When blocked, tell me what's missing and ask directly.
+Never work around a blocker without my approval.
+
 ## Replies
 
 Use the `adhd` skill by default unless I opt out.
